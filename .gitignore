@@ -1,0 +1,8 @@
+target/
+*.wav
+ft8_log.txt
+band.txt
+ft8/ft8_lib/
+transmittingPics/
+__pycache__/
+digitui_log.txt

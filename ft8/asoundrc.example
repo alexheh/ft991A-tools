@@ -1,0 +1,10 @@
+# Make the "usbstream" device (which QSSTV keeps selecting) work as a normal USB sound card
+pcm.!usbstream {
+    @args [ CARD ]
+    @args.CARD { type string }
+    type plug
+    slave.pcm {
+        type hw
+        card $CARD
+    }
+}
